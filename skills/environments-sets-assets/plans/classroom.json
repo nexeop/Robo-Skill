@@ -1,0 +1,691 @@
+{
+ "set": "Classroom",
+ "theme": "Bright primary-school classroom on quiz day; story sign on the board: QUIZ TODAY - NO COPYING!",
+ "palette": {
+  "wall": [
+   0.955,
+   0.83,
+   0.578
+  ],
+  "wainscot": [
+   0.155,
+   0.429,
+   0.791
+  ],
+  "ceiling": [
+   0.92,
+   0.92,
+   0.9
+  ],
+  "trim": [
+   0.88,
+   0.88,
+   0.86
+  ],
+  "door": [
+   0.55,
+   0.05,
+   0.03
+  ],
+  "wood": [
+   0.35,
+   0.18,
+   0.07
+  ],
+  "seat": [
+   0.05,
+   0.25,
+   0.75
+  ]
+ },
+ "defs": {
+  "walls": {
+   "ph": "painted_plaster_wall",
+   "target": "wall",
+   "flatten": 0.6,
+   "size_m": 2.0,
+   "nor": 0.25
+  },
+  "wainscot": {
+   "ph": "painted_plaster_wall",
+   "target": "wainscot",
+   "flatten": 0.7,
+   "size_m": 2.0,
+   "nor": 0.3
+  },
+  "ceiling": {
+   "ph": "painted_plaster_wall",
+   "target": "ceiling",
+   "flatten": 0.9,
+   "size_m": 2.0,
+   "nor": 0.1,
+   "emission": 0.35
+  },
+  "trim": {
+   "flat": "trim",
+   "roughness": 0.35
+  },
+  "door": {
+   "flat": "door",
+   "roughness": 0.4
+  },
+  "frame_wood": {
+   "flat": "wood",
+   "roughness": 0.45
+  }
+ },
+ "materials": [
+  {
+   "material": "M_ClassWall",
+   "def": "walls"
+  },
+  {
+   "objects": [
+    "Classroom_Ceiling"
+   ],
+   "def": "ceiling"
+  },
+  {
+   "objects": [
+    "Classroom_Door"
+   ],
+   "def": "door"
+  },
+  {
+   "material": "tkan",
+   "paint": "seat",
+   "grain": 0.3
+  }
+ ],
+ "window_views": [
+  {
+   "objects": [
+    "Classroom_Window0",
+    "Classroom_Window1"
+   ],
+   "hdri": "sunny_rose_garden",
+   "heading": 135,
+   "strength": 1.8
+  }
+ ],
+ "arch": {
+  "boxes": [
+   {
+    "name": "Wainscot_N",
+    "lo": [
+     195,
+     4.98,
+     0
+    ],
+    "hi": [
+     205,
+     5.0,
+     0.9
+    ],
+    "def": "wainscot"
+   },
+   {
+    "name": "Wainscot_S",
+    "lo": [
+     195,
+     -5.0,
+     0
+    ],
+    "hi": [
+     205,
+     -4.98,
+     0.9
+    ],
+    "def": "wainscot"
+   },
+   {
+    "name": "Wainscot_E",
+    "lo": [
+     204.98,
+     -5,
+     0
+    ],
+    "hi": [
+     205,
+     5,
+     0.9
+    ],
+    "def": "wainscot"
+   },
+   {
+    "name": "Wainscot_W",
+    "lo": [
+     195,
+     -5,
+     0
+    ],
+    "hi": [
+     195.02,
+     5,
+     0.9
+    ],
+    "def": "wainscot"
+   },
+   {
+    "name": "Rail_N",
+    "lo": [
+     195,
+     4.965,
+     0.9
+    ],
+    "hi": [
+     205,
+     5.0,
+     0.95
+    ],
+    "def": "trim"
+   },
+   {
+    "name": "Rail_S",
+    "lo": [
+     195,
+     -5.0,
+     0.9
+    ],
+    "hi": [
+     205,
+     -4.965,
+     0.95
+    ],
+    "def": "trim"
+   },
+   {
+    "name": "Rail_E",
+    "lo": [
+     204.965,
+     -5,
+     0.9
+    ],
+    "hi": [
+     205,
+     2.95,
+     0.95
+    ],
+    "def": "trim"
+   },
+   {
+    "name": "Rail_W",
+    "lo": [
+     195,
+     -5,
+     0.9
+    ],
+    "hi": [
+     195.035,
+     5,
+     0.95
+    ],
+    "def": "trim"
+   }
+  ],
+  "windows": [
+   {
+    "axis": "x",
+    "plane": 195.0,
+    "side": 1,
+    "span": [
+     -3.6,
+     -1.4
+    ],
+    "z": [
+     1.0,
+     2.5
+    ],
+    "curtains": "none",
+    "frame_def": "trim",
+    "bars": 1
+   },
+   {
+    "axis": "x",
+    "plane": 195.0,
+    "side": 1,
+    "span": [
+     0.4,
+     2.6
+    ],
+    "z": [
+     1.0,
+     2.5
+    ],
+    "curtains": "none",
+    "frame_def": "trim",
+    "bars": 1
+   }
+  ],
+  "images": [
+   {
+    "name": "Chalk",
+    "image": "class_chalk.png",
+    "wall": [
+     "y",
+     4.78,
+     -1
+    ],
+    "along": 200.0,
+    "z": 2.15,
+    "size": [
+     3.7,
+     2.26
+    ],
+    "off": 0.006,
+    "roughness": 0.9
+   },
+   {
+    "name": "Alphabet",
+    "image": "class_alphabet.png",
+    "wall": [
+     "y",
+     -5.0,
+     1
+    ],
+    "along": 200.0,
+    "z": 2.78,
+    "size": [
+     8.0,
+     0.45
+    ]
+   },
+   {
+    "name": "Bulletin",
+    "image": "class_bulletin.png",
+    "wall": [
+     "y",
+     -5.0,
+     1
+    ],
+    "along": 197.6,
+    "z": 1.65,
+    "size": [
+     2.2,
+     1.2
+    ],
+    "frame_def": "frame_wood"
+   },
+   {
+    "name": "Solar",
+    "image": "class_solar.png",
+    "wall": [
+     "x",
+     205.0,
+     -1
+    ],
+    "along": -2.6,
+    "z": 1.75,
+    "size": [
+     1.2,
+     0.9
+    ],
+    "frame_def": "frame_wood"
+   },
+   {
+    "name": "Welcome",
+    "image": "class_welcome.png",
+    "wall": [
+     "x",
+     205.0,
+     -1
+    ],
+    "along": 0.2,
+    "z": 2.65,
+    "size": [
+     3.0,
+     0.5
+    ]
+   },
+   {
+    "name": "ArtRow",
+    "image": "class_artrow.png",
+    "wall": [
+     "x",
+     205.0,
+     -1
+    ],
+    "along": 0.2,
+    "z": 1.65,
+    "size": [
+     2.4,
+     0.75
+    ]
+   },
+   {
+    "name": "PosterRead",
+    "image": "class_poster_read.png",
+    "wall": [
+     "y",
+     5.0,
+     -1
+    ],
+    "along": 197.0,
+    "z": 1.95,
+    "size": [
+     1.0,
+     0.7
+    ],
+    "off": 0.07
+   },
+   {
+    "name": "PosterMath",
+    "image": "class_poster_math.png",
+    "wall": [
+     "y",
+     5.0,
+     -1
+    ],
+    "along": 203.2,
+    "z": 1.95,
+    "size": [
+     1.0,
+     0.7
+    ],
+    "off": 0.07
+   }
+  ],
+  "bunting": [
+   {
+    "name": "A",
+    "p0": [
+     195.1,
+     -4.9,
+     3.05
+    ],
+    "p1": [
+     204.9,
+     4.9,
+     3.05
+    ],
+    "n": 26,
+    "sag": 0.35,
+    "size": 0.2,
+    "colours": [
+     [
+      0.8,
+      0.07,
+      0.05
+     ],
+     [
+      0.9,
+      0.33,
+      0.01
+     ],
+     [
+      0.9,
+      0.65,
+      0.02
+     ],
+     [
+      0.05,
+      0.55,
+      0.15
+     ],
+     [
+      0.03,
+      0.3,
+      0.75
+     ],
+     [
+      0.35,
+      0.08,
+      0.6
+     ]
+    ]
+   },
+   {
+    "name": "B",
+    "p0": [
+     195.1,
+     4.9,
+     3.05
+    ],
+    "p1": [
+     204.9,
+     -4.9,
+     3.05
+    ],
+    "n": 26,
+    "sag": 0.35,
+    "size": 0.2,
+    "colours": [
+     [
+      0.35,
+      0.08,
+      0.6
+     ],
+     [
+      0.03,
+      0.3,
+      0.75
+     ],
+     [
+      0.05,
+      0.55,
+      0.15
+     ],
+     [
+      0.9,
+      0.65,
+      0.02
+     ],
+     [
+      0.9,
+      0.33,
+      0.01
+     ],
+     [
+      0.8,
+      0.07,
+      0.05
+     ]
+    ]
+   }
+  ]
+ },
+ "props": [
+  {
+   "key": "apple",
+   "src": "polyhaven",
+   "id": "food_apple_01",
+   "at": [
+    197.05,
+    3.05
+   ],
+   "longest": 0.09
+  },
+  {
+   "key": "tbooks",
+   "src": "sketchfab",
+   "q": [
+    "stack of books",
+    "books stack"
+   ],
+   "words": [
+    "book"
+   ],
+   "at": [
+    197.45,
+    3.05
+   ],
+   "longest": 0.3,
+   "rot": 20
+  },
+  {
+   "key": "stationery",
+   "src": "polyhaven",
+   "id": "stationery_supplies",
+   "at": [
+    197.85,
+    3.2
+   ],
+   "longest": 0.28
+  },
+  {
+   "key": "notebook",
+   "src": "polyhaven",
+   "id": "binder_notebook",
+   "at": [
+    199.0,
+    1.0
+   ],
+   "longest": 0.3,
+   "rot": 8,
+   "copies": [
+    [
+     201.0,
+     -1.0,
+     15
+    ],
+    [
+     197.0,
+     -1.0,
+     -10
+    ],
+    [
+     203.0,
+     1.0,
+     5
+    ],
+    [
+     199.0,
+     -3.0,
+     0
+    ],
+    [
+     203.0,
+     -3.0,
+     -20
+    ]
+   ]
+  },
+  {
+   "key": "bookshelf",
+   "src": "polyhaven",
+   "id": "wooden_bookshelf_worn",
+   "at": [
+    202.6,
+    -4.72
+   ],
+   "height": 1.7,
+   "z": 0.0,
+   "rot": 180,
+   "floor": true,
+   "max_faces": 20000
+  },
+  {
+   "key": "ency",
+   "src": "polyhaven",
+   "id": "book_encyclopedia_set_01",
+   "at": [
+    202.4,
+    -4.72
+   ],
+   "longest": 0.5,
+   "z_from": 2.4,
+   "rot": 180
+  },
+  {
+   "key": "globe",
+   "src": "sketchfab",
+   "q": [
+    "desk globe",
+    "world globe"
+   ],
+   "words": [
+    "globe"
+   ],
+   "at": [
+    203.15,
+    -4.72
+   ],
+   "height": 0.38,
+   "z_from": 2.4,
+   "max_faces": 25000
+  },
+  {
+   "key": "backpack",
+   "src": "sketchfab",
+   "q": [
+    "school backpack",
+    "backpack"
+   ],
+   "words": [
+    "backpack",
+    "bag"
+   ],
+   "at": [
+    197.6,
+    -0.6
+   ],
+   "height": 0.42,
+   "z": 0.0,
+   "floor": true,
+   "max_faces": 15000,
+   "copies": [
+    [
+     203.6,
+     -2.6,
+     40
+    ],
+    [
+     195.75,
+     3.9,
+     -20
+    ]
+   ]
+  },
+  {
+   "key": "plant",
+   "src": "polyhaven",
+   "id": "potted_plant_04",
+   "at": [
+    195.45,
+    4.5
+   ],
+   "height": 0.95,
+   "z": 0.0,
+   "floor": true,
+   "max_faces": 15000,
+   "copies": [
+    [
+     204.5,
+     -4.45,
+     30
+    ]
+   ]
+  },
+  {
+   "key": "clock",
+   "src": "polyhaven",
+   "id": "wall_clock",
+   "wall": [
+    "x",
+    205.0,
+    -1
+   ],
+   "along": 3.5,
+   "z": 2.6,
+   "longest": 0.38
+  },
+  {
+   "key": "succulent",
+   "src": "polyhaven",
+   "id": "potted_plant_01",
+   "at": [
+    195.09,
+    -2.5
+   ],
+   "height": 0.24,
+   "z_from": 1.3,
+   "copies": [
+    [
+     195.09,
+     1.5,
+     0
+    ]
+   ]
+  }
+ ]
+}

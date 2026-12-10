@@ -1,0 +1,223 @@
+{
+ "fps": 30,
+ "duration": 118.897,
+ "f_last": 3568,
+ "lines": [
+  {
+   "line": 1,
+   "text": "I jumped inside a volcano right from the top of its mouth.",
+   "start": 0.0,
+   "end": 2.4,
+   "f_start": 1,
+   "f_end": 73,
+   "estimated": false
+  },
+  {
+   "line": 2,
+   "text": "It was fifty feet deep and I fell straight into the lava with a giant splash.",
+   "start": 2.6,
+   "end": 6.52,
+   "f_start": 79,
+   "f_end": 197,
+   "estimated": false
+  },
+  {
+   "line": 3,
+   "text": "I thought I was done for, but the lava was warm like a bath, so I started swimming.",
+   "start": 6.92,
+   "end": 10.5,
+   "f_start": 209,
+   "f_end": 316,
+   "estimated": false
+  },
+  {
+   "line": 4,
+   "text": "Deep in the melting lava, hundreds of lava fish with flame tails shot past me, all screaming and running from something.",
+   "start": 10.72,
+   "end": 16.06,
+   "f_start": 323,
+   "f_end": 483,
+   "estimated": true
+  },
+  {
+   "line": 5,
+   "text": "I followed them to the bottom, and there was Max, stuck up to his waist in hardened lava, waving both arms at me.",
+   "start": 16.22,
+   "end": 21.36,
+   "f_start": 488,
+   "f_end": 642,
+   "estimated": false
+  },
+  {
+   "line": 6,
+   "text": "\"Dude, the volcano erupts in five minutes, the whole town is right under it, and only the fire pearl can stop it,\" he said.",
+   "start": 21.44,
+   "end": 26.96,
+   "f_start": 644,
+   "f_end": 810,
+   "estimated": false
+  },
+  {
+   "line": 7,
+   "text": "I grabbed his hands and pulled as hard as I could, and he popped out like a cork and landed on my head.",
+   "start": 27.08,
+   "end": 31.56,
+   "f_start": 813,
+   "f_end": 948,
+   "estimated": false
+  },
+  {
+   "line": 8,
+   "text": "Max pointed at a cave with a giant stone face over the door and said, \"The lava king keeps the pearl in there, and nobody has ever come out.\"",
+   "start": 31.8,
+   "end": 38.12,
+   "f_start": 955,
+   "f_end": 1145,
+   "estimated": false
+  },
+  {
+   "line": 9,
+   "text": "We raced over, and a huge lava octopus was guarding the door with all eight arms crossed.",
+   "start": 38.24,
+   "end": 42.42,
+   "f_start": 1148,
+   "f_end": 1274,
+   "estimated": false
+  },
+  {
+   "line": 10,
+   "text": "Max tossed it a bag of chips, the octopus caught it and slid out of the way, and Max yelled, \"Four minutes.\"",
+   "start": 42.76,
+   "end": 47.18,
+   "f_start": 1284,
+   "f_end": 1416,
+   "estimated": true
+  },
+  {
+   "line": 11,
+   "text": "Inside, the floor was made of lava rocks that sank the second you touched them, and the lava behind us was already rising.",
+   "start": 47.54,
+   "end": 52.7,
+   "f_start": 1427,
+   "f_end": 1582,
+   "estimated": false
+  },
+  {
+   "line": 12,
+   "text": "We jumped from rock to rock as they melted, I slipped on the last one, and Max grabbed my hood and yanked me onto the ledge just in time.",
+   "start": 52.88,
+   "end": 59.26,
+   "f_start": 1587,
+   "f_end": 1779,
+   "estimated": false
+  },
+  {
+   "line": 13,
+   "text": "Then a wall of flame bats came screeching out of the dark, right at our faces, and Max shouted, \"Three minutes.\"",
+   "start": 59.5,
+   "end": 64.5,
+   "f_start": 1786,
+   "f_end": 1936,
+   "estimated": false
+  },
+  {
+   "line": 14,
+   "text": "He yelled, \"Cover your ears,\" and screamed so loud that every bat flew straight back into the ceiling and stayed there.",
+   "start": 64.78,
+   "end": 70.8,
+   "f_start": 1944,
+   "f_end": 2125,
+   "estimated": false
+  },
+  {
+   "line": 15,
+   "text": "At the end of the cave, the fire pearl sat on a tall rock, glowing like a tiny sun, and the walls were cracking around it.",
+   "start": 70.9,
+   "end": 76.68,
+   "f_start": 2128,
+   "f_end": 2301,
+   "estimated": false
+  },
+  {
+   "line": 16,
+   "text": "The second I grabbed it, the cave shook, a crack ripped open across the ceiling, and boiling lava poured through.",
+   "start": 76.78,
+   "end": 81.76,
+   "f_start": 2304,
+   "f_end": 2454,
+   "estimated": false
+  },
+  {
+   "line": 17,
+   "text": "Max pointed up and yelled, \"That's the leak, two minutes, plug it,\" so we swam straight up as fast as we could.",
+   "start": 82.02,
+   "end": 86.58,
+   "f_start": 2462,
+   "f_end": 2598,
+   "estimated": false
+  },
+  {
+   "line": 18,
+   "text": "The crack kept getting wider, the lava above it roared like a pot about to boil over, and chunks of rock fell past our heads.",
+   "start": 86.78,
+   "end": 92.32,
+   "f_start": 2604,
+   "f_end": 2771,
+   "estimated": false
+  },
+  {
+   "line": 19,
+   "text": "Max counted down, \"Ten, nine, eight,\" I pushed the pearl into the crack with both hands, it stuck on three, and the whole volcano went quiet.",
+   "start": 92.56,
+   "end": 99.66,
+   "f_start": 2778,
+   "f_end": 2991,
+   "estimated": false
+  },
+  {
+   "line": 20,
+   "text": "Then the volcano let out one giant burp and shot us out the top like two rockets.",
+   "start": 99.96,
+   "end": 104.08,
+   "f_start": 3000,
+   "f_end": 3123,
+   "estimated": false
+  },
+  {
+   "line": 21,
+   "text": "We flew over the whole town, waved at the mall, and landed in my backyard, right on the trampoline.",
+   "start": 104.38,
+   "end": 108.78,
+   "f_start": 3132,
+   "f_end": 3264,
+   "estimated": false
+  },
+  {
+   "line": 22,
+   "text": "Mom opened the back door, looked at me, and said, \"Why are you orange?\"",
+   "start": 108.98,
+   "end": 112.02,
+   "f_start": 3270,
+   "f_end": 3362,
+   "estimated": false
+  },
+  {
+   "line": 23,
+   "text": "\"I jumped inside a volcano,\" I said.",
+   "start": 112.24,
+   "end": 113.9,
+   "f_start": 3368,
+   "f_end": 3418,
+   "estimated": false
+  },
+  {
+   "line": 24,
+   "text": "So Max and I saved the whole town with three seconds left, and tomorrow we're going back for our chips.",
+   "start": 114.12,
+   "end": 118.6,
+   "f_start": 3425,
+   "f_end": 3559,
+   "estimated": false
+  }
+ ]
+}

@@ -1,0 +1,413 @@
+{
+ "set": "BusStop",
+ "theme": "Sunny small-town high street: pastel shops with signs, glossy framed windows, lamps, hydrant, mailbox, bikes.",
+ "palette": {
+  "trim": [
+   0.9,
+   0.9,
+   0.88
+  ],
+  "metal": [
+   0.25,
+   0.27,
+   0.3
+  ]
+ },
+ "defs": {
+  "b0": {
+   "ph": "painted_brick",
+   "target": [
+    0.93,
+    0.55,
+    0.45
+   ],
+   "flatten": 0.35,
+   "nor": 0.5
+  },
+  "b1": {
+   "ph": "painted_plaster_wall",
+   "target": [
+    0.55,
+    0.75,
+    0.9
+   ],
+   "flatten": 0.4,
+   "size_m": 2.0,
+   "nor": 0.3
+  },
+  "b2": {
+   "ph": "white_bricks",
+   "target": [
+    0.95,
+    0.85,
+    0.5
+   ],
+   "flatten": 0.35,
+   "nor": 0.5
+  },
+  "b3": {
+   "ph": "painted_plaster_wall",
+   "target": [
+    0.6,
+    0.85,
+    0.6
+   ],
+   "flatten": 0.4,
+   "size_m": 2.0,
+   "nor": 0.3
+  },
+  "b4": {
+   "ph": "whitewashed_brick",
+   "target": [
+    0.85,
+    0.6,
+    0.85
+   ],
+   "flatten": 0.35,
+   "nor": 0.5
+  },
+  "b5": {
+   "ph": "painted_plaster_wall",
+   "target": [
+    0.95,
+    0.7,
+    0.4
+   ],
+   "flatten": 0.4,
+   "size_m": 2.0,
+   "nor": 0.3
+  },
+  "b6": {
+   "ph": "concrete_brick_wall_001",
+   "target": [
+    0.7,
+    0.7,
+    0.8
+   ],
+   "flatten": 0.35,
+   "nor": 0.5
+  },
+  "glass": {
+   "flat": [
+    0.03,
+    0.06,
+    0.11
+   ],
+   "roughness": 0.04,
+   "metallic": 0.6
+  },
+  "trim": {
+   "flat": "trim",
+   "roughness": 0.35
+  },
+  "metal": {
+   "flat": "metal",
+   "roughness": 0.35,
+   "metallic": 0.8
+  }
+ },
+ "materials": [
+  {
+   "material": "M_Bldg0",
+   "def": "b0"
+  },
+  {
+   "material": "M_Bldg1",
+   "def": "b1"
+  },
+  {
+   "material": "M_Bldg2",
+   "def": "b2"
+  },
+  {
+   "material": "M_Bldg3",
+   "def": "b3"
+  },
+  {
+   "material": "M_Bldg4",
+   "def": "b4"
+  },
+  {
+   "material": "M_Bldg5",
+   "def": "b5"
+  },
+  {
+   "material": "M_Bldg6",
+   "def": "b6"
+  },
+  {
+   "material": "M_DarkGlass",
+   "def": "glass"
+  }
+ ],
+ "arch": {
+  "auto_frames": {
+   "material": "M_DarkGlass",
+   "def": "trim",
+   "w": 0.08,
+   "d": 0.06
+  },
+  "boxes": [
+   {
+    "name": "BusSignPole",
+    "lo": [
+     102.57,
+     -1.57,
+     0.2
+    ],
+    "hi": [
+     102.63,
+     -1.51,
+     2.65
+    ],
+    "def": "metal"
+   }
+  ],
+  "images": [
+   {
+    "name": "Bakery",
+    "image": "street_sign_bakery.png",
+    "wall": [
+     "y",
+     6.0,
+     -1
+    ],
+    "along": 87.0,
+    "z": 3.4,
+    "size": [
+     3.2,
+     0.7
+    ],
+    "off": 0.03
+   },
+   {
+    "name": "Pizza",
+    "image": "street_sign_pizza.png",
+    "wall": [
+     "y",
+     6.0,
+     -1
+    ],
+    "along": 98.0,
+    "z": 3.4,
+    "size": [
+     3.2,
+     0.7
+    ],
+    "off": 0.03
+   },
+   {
+    "name": "Books",
+    "image": "street_sign_books.png",
+    "wall": [
+     "y",
+     6.0,
+     -1
+    ],
+    "along": 108.0,
+    "z": 3.4,
+    "size": [
+     3.2,
+     0.7
+    ],
+    "off": 0.03
+   },
+   {
+    "name": "Cafe",
+    "image": "street_sign_cafe.png",
+    "wall": [
+     "y",
+     -16.0,
+     1
+    ],
+    "along": 86.0,
+    "z": 3.4,
+    "size": [
+     3.2,
+     0.7
+    ],
+    "off": 0.03
+   },
+   {
+    "name": "Toys",
+    "image": "street_sign_toys.png",
+    "wall": [
+     "y",
+     -16.0,
+     1
+    ],
+    "along": 95.0,
+    "z": 3.4,
+    "size": [
+     3.2,
+     0.7
+    ],
+    "off": 0.03
+   },
+   {
+    "name": "Flowers",
+    "image": "street_sign_flowers.png",
+    "wall": [
+     "y",
+     -16.0,
+     1
+    ],
+    "along": 104.0,
+    "z": 3.4,
+    "size": [
+     3.2,
+     0.7
+    ],
+    "off": 0.03
+   },
+   {
+    "name": "BusPlate",
+    "image": "street_busstop_plate.png",
+    "loc": [
+     102.55,
+     -1.54,
+     2.3
+    ],
+    "rot": -90,
+    "size": [
+     0.45,
+     0.6
+    ]
+   }
+  ]
+ },
+ "props": [
+  {
+   "key": "lamp",
+   "src": "polyhaven",
+   "id": "street_lamp_01",
+   "at": [
+    90.0,
+    2.4
+   ],
+   "height": 4.5,
+   "floor": true,
+   "max_faces": 15000,
+   "copies": [
+    [
+     106.0,
+     2.4,
+     0
+    ],
+    [
+     92.0,
+     -12.3,
+     180
+    ],
+    [
+     104.0,
+     -12.3,
+     180
+    ]
+   ]
+  },
+  {
+   "key": "hydrant",
+   "src": "polyhaven",
+   "id": "fire_hydrant",
+   "at": [
+    90.8,
+    -1.45
+   ],
+   "height": 0.7,
+   "floor": true,
+   "drop": [
+    "aged"
+   ]
+  },
+  {
+   "key": "bin",
+   "src": "polyhaven",
+   "id": "metal_trash_can",
+   "drop": [
+    "rust",
+    "lid"
+   ],
+   "at": [
+    103.2,
+    -1.45
+   ],
+   "height": 0.62,
+   "floor": true,
+   "copies": [
+    [
+     96.0,
+     -12.4,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "mailbox",
+   "src": "sketchfab",
+   "q": [
+    "mailbox",
+    "post box"
+   ],
+   "words": [
+    "mail",
+    "post"
+   ],
+   "at": [
+    92.0,
+    2.4
+   ],
+   "height": 1.15,
+   "floor": true,
+   "max_faces": 15000
+  },
+  {
+   "key": "bike",
+   "src": "sketchfab",
+   "q": [
+    "bicycle",
+    "bike"
+   ],
+   "words": [
+    "bicycle",
+    "bike"
+   ],
+   "at": [
+    105.0,
+    2.5
+   ],
+   "longest": 1.7,
+   "floor": true,
+   "max_faces": 20000
+  },
+  {
+   "key": "planter",
+   "src": "polyhaven",
+   "id": "planter_box_01",
+   "at": [
+    88.0,
+    2.4
+   ],
+   "longest": 1.2,
+   "floor": true,
+   "copies": [
+    [
+     110.0,
+     2.4,
+     0
+    ]
+   ]
+  },
+  {
+   "key": "utility",
+   "src": "polyhaven",
+   "id": "utility_box_01",
+   "at": [
+    85.5,
+    2.5
+   ],
+   "height": 1.2,
+   "floor": true
+  }
+ ]
+}

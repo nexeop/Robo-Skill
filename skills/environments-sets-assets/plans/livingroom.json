@@ -1,0 +1,446 @@
+{
+ "set": "LivingRoom",
+ "theme": "Cozy family living room on a lazy afternoon: Grandma's visit, toys on the floor, family photos.",
+ "palette": {
+  "wall": [
+   0.434,
+   0.578,
+   0.352
+  ],
+  "ceiling": [
+   0.93,
+   0.92,
+   0.88
+  ],
+  "trim": [
+   0.88,
+   0.87,
+   0.84
+  ],
+  "curtain": [
+   0.75,
+   0.42,
+   0.04
+  ],
+  "wood": [
+   0.3,
+   0.15,
+   0.06
+  ]
+ },
+ "defs": {
+  "walls": {
+   "ph": "painted_plaster_wall",
+   "target": "wall",
+   "flatten": 0.6,
+   "size_m": 2.0,
+   "nor": 0.25
+  },
+  "ceiling": {
+   "ph": "painted_plaster_wall",
+   "target": "ceiling",
+   "flatten": 0.9,
+   "size_m": 2.0,
+   "nor": 0.1,
+   "emission": 0.35
+  },
+  "rug": {
+   "ph": "quatrefoil_jacquard_fabric",
+   "size_m": 0.8,
+   "nor": 0.5
+  },
+  "curtain": {
+   "ph": "velour_velvet",
+   "target": "curtain",
+   "flatten": 0.3,
+   "size_m": 0.6,
+   "nor": 0.4
+  },
+  "trim": {
+   "flat": "trim",
+   "roughness": 0.35
+  },
+  "frame_wood": {
+   "flat": "wood",
+   "roughness": 0.45
+  }
+ },
+ "materials": [
+  {
+   "material": "M_WallBeige",
+   "def": "walls"
+  },
+  {
+   "objects": [
+    "LivingRoom_Ceiling"
+   ],
+   "def": "ceiling"
+  },
+  {
+   "objects": [
+    "LivingRoom_Rug"
+   ],
+   "def": "rug"
+  }
+ ],
+ "window_views": [
+  {
+   "objects": [
+    "LivingRoom_Window0"
+   ],
+   "hdri": "sunny_rose_garden",
+   "heading": -110,
+   "strength": 1.8
+  },
+  {
+   "objects": [
+    "LivingRoom_Window1"
+   ],
+   "hdri": "sunny_rose_garden",
+   "heading": 135,
+   "strength": 1.8
+  }
+ ],
+ "arch": {
+  "baseboards": {
+   "def": "trim",
+   "height": 0.1,
+   "walls": [
+    [
+     "y",
+     4.0,
+     -1,
+     496,
+     504
+    ],
+    [
+     "y",
+     -4.0,
+     1,
+     496,
+     504
+    ],
+    [
+     "x",
+     504.0,
+     -1,
+     -4,
+     4
+    ],
+    [
+     "x",
+     496.0,
+     1,
+     -4,
+     4
+    ]
+   ]
+  },
+  "windows": [
+   {
+    "axis": "y",
+    "plane": 4.0,
+    "side": -1,
+    "span": [
+     498.8,
+     501.2
+    ],
+    "z": [
+     1.1,
+     2.3
+    ],
+    "curtains": "both",
+    "curtain_def": "curtain",
+    "frame_def": "trim",
+    "bars": 1,
+    "curtain_bottom": 0.9
+   },
+   {
+    "axis": "x",
+    "plane": 496.0,
+    "side": 1,
+    "span": [
+     -1.8,
+     -0.2
+    ],
+    "z": [
+     1.0,
+     2.2
+    ],
+    "curtains": "both",
+    "curtain_def": "curtain",
+    "frame_def": "trim",
+    "bars": 1,
+    "curtain_bottom": 0.85
+   }
+  ],
+  "images": [
+   {
+    "name": "HomeSign",
+    "image": "living_home_sign.png",
+    "wall": [
+     "y",
+     -4.0,
+     1
+    ],
+    "along": 500.0,
+    "z": 1.75,
+    "size": [
+     1.5,
+     0.45
+    ],
+    "frame_def": "frame_wood"
+   },
+   {
+    "name": "KidArt",
+    "image": "kid_drawing_1.png",
+    "wall": [
+     "y",
+     4.0,
+     -1
+    ],
+    "along": 502.3,
+    "z": 1.55,
+    "size": [
+     0.42,
+     0.58
+    ],
+    "frame_def": "frame_wood",
+    "frame_w": 0.03
+   }
+  ]
+ },
+ "props": [
+  {
+   "key": "pillows",
+   "src": "polyhaven",
+   "id": "throw_pillows_01",
+   "at": [
+    500.0,
+    3.0
+   ],
+   "longest": 1.0,
+   "z_from": 1.3,
+   "max_faces": 15000,
+   "rot": 180
+  },
+  {
+   "key": "vase",
+   "src": "polyhaven",
+   "id": "ceramic_vase_04",
+   "at": [
+    499.75,
+    1.5
+   ],
+   "height": 0.25
+  },
+  {
+   "key": "books",
+   "src": "sketchfab",
+   "q": [
+    "stack of books",
+    "books stack"
+   ],
+   "words": [
+    "book"
+   ],
+   "at": [
+    500.15,
+    1.65
+   ],
+   "longest": 0.28,
+   "rot": -30
+  },
+  {
+   "key": "duck",
+   "src": "polyhaven",
+   "id": "rubber_duck_toy",
+   "at": [
+    499.6,
+    1.25
+   ],
+   "longest": 0.1,
+   "rot": 40
+  },
+  {
+   "key": "pendant",
+   "src": "polyhaven",
+   "id": "modern_ceiling_lamp_01",
+   "hang": [
+    500.0,
+    1.5
+   ],
+   "ceiling": 2.8,
+   "longest": 0.55
+  },
+  {
+   "key": "moneytree",
+   "src": "polyhaven",
+   "id": "pachira_aquatica_01",
+   "keep": "_d",
+   "at": [
+    496.6,
+    -3.45
+   ],
+   "height": 1.5,
+   "z": 0.0,
+   "floor": true,
+   "max_faces": 25000
+  },
+  {
+   "key": "calathea",
+   "src": "polyhaven",
+   "id": "calathea_orbifolia_01",
+   "keep": "_a",
+   "at": [
+    503.5,
+    -1.4
+   ],
+   "height": 0.7,
+   "z": 0.0,
+   "floor": true,
+   "max_faces": 15000
+  },
+  {
+   "key": "sidetable",
+   "src": "polyhaven",
+   "id": "side_table_01",
+   "at": [
+    497.4,
+    2.4
+   ],
+   "height": 0.55,
+   "z": 0.0,
+   "floor": true
+  },
+  {
+   "key": "sideplant",
+   "src": "polyhaven",
+   "id": "potted_plant_01",
+   "at": [
+    497.4,
+    2.4
+   ],
+   "height": 0.28,
+   "z_from": 1.2
+  },
+  {
+   "key": "football",
+   "src": "polyhaven",
+   "id": "football",
+   "at": [
+    502.7,
+    2.0
+   ],
+   "longest": 0.22,
+   "z": 0.0,
+   "keep": "inflated"
+  },
+  {
+   "key": "blocks",
+   "src": "sketchfab",
+   "q": [
+    "toy blocks",
+    "wooden toy blocks"
+   ],
+   "words": [
+    "block",
+    "cube",
+    "toy"
+   ],
+   "at": [
+    498.25,
+    2.55
+   ],
+   "longest": 0.35,
+   "z": 0.0,
+   "max_faces": 15000
+  },
+  {
+   "key": "toycar",
+   "src": "sketchfab",
+   "q": [
+    "toy car",
+    "toy truck"
+   ],
+   "words": [
+    "toy",
+    "car",
+    "truck"
+   ],
+   "at": [
+    502.3,
+    -2.6
+   ],
+   "longest": 0.3,
+   "z": 0.0,
+   "rot": 30,
+   "max_faces": 15000
+  },
+  {
+   "key": "frame1",
+   "src": "polyhaven",
+   "id": "hanging_picture_frame_01",
+   "wall": [
+    "x",
+    504.0,
+    -1
+   ],
+   "along": -2.2,
+   "z": 1.6,
+   "longest": 0.7
+  },
+  {
+   "key": "frame2",
+   "src": "polyhaven",
+   "id": "fancy_picture_frame_01",
+   "wall": [
+    "x",
+    504.0,
+    -1
+   ],
+   "along": 0.1,
+   "z": 1.7,
+   "longest": 0.55
+  },
+  {
+   "key": "frame3",
+   "src": "polyhaven",
+   "id": "hanging_picture_frame_02",
+   "wall": [
+    "x",
+    504.0,
+    -1
+   ],
+   "along": 2.0,
+   "z": 1.55,
+   "longest": 0.5
+  },
+  {
+   "key": "frame4",
+   "src": "polyhaven",
+   "id": "hanging_picture_frame_03",
+   "wall": [
+    "x",
+    496.0,
+    1
+   ],
+   "along": 1.3,
+   "z": 1.7,
+   "longest": 0.5
+  },
+  {
+   "key": "clock",
+   "src": "polyhaven",
+   "id": "wall_clock",
+   "wall": [
+    "y",
+    -4.0,
+    1
+   ],
+   "along": 502.5,
+   "z": 2.1,
+   "longest": 0.36
+  }
+ ]
+}

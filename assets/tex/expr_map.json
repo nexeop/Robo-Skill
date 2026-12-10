@@ -1,0 +1,172 @@
+{
+ "emotions": {
+  "neutral": [
+   401,
+   402
+  ],
+  "smug": [
+   403,
+   404
+  ],
+  "skeptical": [
+   405,
+   406
+  ],
+  "shocked": [
+   407,
+   408
+  ],
+  "angry": [
+   409,
+   410
+  ],
+  "worried": [
+   411,
+   412
+  ],
+  "nervous": [
+   413,
+   414
+  ],
+  "bored": [
+   415,
+   416
+  ],
+  "happy": [
+   417,
+   418
+  ],
+  "excited": [
+   419,
+   420
+  ],
+  "sideeye": [
+   421,
+   422
+  ],
+  "confused": [
+   423,
+   424
+  ],
+  "laughing": [
+   425,
+   426
+  ],
+  "stunned": [
+   427,
+   428
+  ],
+  "sad": [
+   429,
+   430
+  ],
+  "cocky": [
+   431,
+   432
+  ],
+  "wink": [
+   433,
+   434
+  ],
+  "realize": [
+   435,
+   436
+  ],
+  "annoyed": [
+   437,
+   438
+  ],
+  "blank": [
+   439,
+   440
+  ]
+ },
+ "mouths": {
+  "line": 1,
+  "flat": 2,
+  "flat_down": 3,
+  "smirk": 4,
+  "smile": 5,
+  "frown": 6,
+  "crooked": 7,
+  "wavy": 8,
+  "grimace": 9,
+  "grin_teeth": 10,
+  "big_grin": 11,
+  "laugh": 12,
+  "o_open": 13,
+  "o_small": 14,
+  "shout": 15,
+  "smirk_teeth": 16,
+  "pursed": 17,
+  "pout": 18,
+  "neutral:MBP": 19,
+  "neutral:small": 20,
+  "neutral:E": 21,
+  "neutral:AI": 22,
+  "neutral:O": 23,
+  "neutral:FV": 24,
+  "neutral:rest": 25,
+  "happy:MBP": 26,
+  "happy:small": 27,
+  "happy:E": 28,
+  "happy:AI": 29,
+  "happy:O": 30,
+  "happy:FV": 31,
+  "happy:rest": 32,
+  "shout:MBP": 33,
+  "shout:small": 34,
+  "shout:E": 35,
+  "shout:AI": 36,
+  "shout:O": 37,
+  "shout:FV": 38,
+  "shout:rest": 39
+ },
+ "rest_mouth": {
+  "neutral": "line",
+  "smug": "smirk",
+  "skeptical": "flat_down",
+  "shocked": "o_open",
+  "angry": "shout",
+  "worried": "wavy",
+  "nervous": "grimace",
+  "bored": "flat",
+  "happy": "smile",
+  "excited": "big_grin",
+  "sideeye": "flat",
+  "confused": "crooked",
+  "laughing": "laugh",
+  "stunned": "o_small",
+  "sad": "frown",
+  "cocky": "smirk_teeth",
+  "wink": "smirk",
+  "realize": "o_open",
+  "annoyed": "flat_down",
+  "blank": "line"
+ },
+ "talk_mood": {
+  "neutral": "neutral",
+  "smug": "happy",
+  "skeptical": "neutral",
+  "shocked": "neutral",
+  "angry": "shout",
+  "worried": "neutral",
+  "nervous": "neutral",
+  "bored": "neutral",
+  "happy": "happy",
+  "excited": "happy",
+  "sideeye": "neutral",
+  "confused": "neutral",
+  "laughing": "happy",
+  "stunned": "neutral",
+  "sad": "neutral",
+  "cocky": "happy",
+  "wink": "happy",
+  "realize": "neutral",
+  "annoyed": "shout",
+  "blank": "neutral"
+ },
+ "start": 401,
+ "face_end": 440,
+ "mouth_end": 39
+}
